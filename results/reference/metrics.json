@@ -1,0 +1,12 @@
+{
+  "mode": "hsv",
+  "frames": 450,
+  "detected": 447,
+  "coverage": 0.9933333333333333,
+  "mean_center_error_px": 0.735163008436335,
+  "rmse_center_px": 0.8490617488108313,
+  "mean_abs_omega_error_rad_s": 0.03731725009801618,
+  "opencv_version": "4.13.0",
+  "numpy_version": "2.3.5",
+  "note": "Against the noise-free prescribed trajectory, not real laboratory measurements."
+}\n

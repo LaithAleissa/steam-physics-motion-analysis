@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.exe
+*.spec
+output/
+app_screenshot.png
+Exported_Data.csv
+.DS_Store
+Thumbs.db
